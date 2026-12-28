@@ -1,0 +1,208 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #f5f5f5;
+  background: #090909;
+  font-synthesis: none;
+  --red: #ef2929;
+  --muted: #999;
+  --panel: #151515;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; background: #090909; }
+button, input { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; }
+
+.topbar {
+  min-height: 32px;
+  padding: 8px 7%;
+  background: #ed2424;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.header {
+  height: 82px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #101010;
+  border-bottom: 1px solid #242424;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 900; letter-spacing: -1px; }
+.logo-icon {
+  width: 42px; height: 42px; border-radius: 10px;
+  display: grid; place-items: center;
+  color: white; background: var(--red);
+}
+.logo small { display: block; color: #888; font-size: 8px; letter-spacing: 2px; margin-top: 3px; }
+.red { color: var(--red); }
+
+.nav { display: flex; gap: 36px; color: #bbb; font-size: 13px; font-weight: 600; }
+.nav a:hover { color: white; }
+.cart-button {
+  display: flex; align-items: center; gap: 9px;
+  border: 1px solid #333; background: #1a1a1a; color: white;
+  border-radius: 7px; padding: 11px 14px; font-weight: 700;
+}
+.cart-button b { background: var(--red); padding: 3px 7px; border-radius: 20px; }
+.mobile-toggle { display: none; background: none; border: 0; color: white; }
+
+.hero {
+  min-height: 550px; padding: 75px 10%;
+  display: flex; align-items: center; justify-content: space-between;
+  background: radial-gradient(ellipse at 80% 45%, #351313 0%, #171010 25%, #090909 65%);
+  overflow: hidden;
+}
+.hero-content { max-width: 570px; position: relative; z-index: 1; }
+.eyebrow { color: #ff4848; font-size: 11px; font-weight: 800; letter-spacing: 2px; }
+.live-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #ed2929; margin-right: 7px; }
+.hero h1 { font-size: clamp(48px, 7vw, 84px); line-height: .98; letter-spacing: -5px; margin: 25px 0; font-weight: 900; }
+.hero h1 span, .section-heading h2 span, .contact h2 span { color: var(--red); }
+.hero-content > p, .contact p { max-width: 440px; line-height: 1.8; color: #aaa; font-size: 14px; }
+.primary-button, .whatsapp-button {
+  display: inline-flex; align-items: center; gap: 12px;
+  padding: 16px 21px; background: var(--red); color: white;
+  border-radius: 5px; font-size: 11px; font-weight: 900; letter-spacing: .5px;
+  margin-top: 20px; transition: .2s;
+}
+.primary-button:hover, .whatsapp-button:hover { background: #ff4444; transform: translateY(-2px); }
+.hero-info { display: flex; gap: 45px; margin-top: 55px; }
+.hero-info strong { display: block; font-size: 23px; }
+.hero-info small { display: block; color: #888; font-size: 9px; letter-spacing: 1px; margin-top: 5px; }
+
+.hero-art { width: 370px; height: 350px; position: relative; display: grid; place-items: center; }
+.art-circle { width: 300px; height: 300px; border: 1px solid #692525; border-radius: 50%; position: absolute; box-shadow: 0 0 80px #8c202033, inset 0 0 80px #8c202022; }
+.art-card {
+  width: 240px; height: 240px; border: 1px solid #652525;
+  background: linear-gradient(145deg, #321414, #111);
+  border-radius: 25px; display: flex; flex-direction: column;
+  justify-content: center; align-items: center; gap: 20px;
+  color: #ef3737; transform: rotate(-8deg);
+  box-shadow: 0 25px 70px #000;
+}
+.art-card span { color: #ddd; font-size: 10px; letter-spacing: 3px; font-weight: 800; }
+.art-label { position: absolute; bottom: 12px; right: 0; font-size: 10px; letter-spacing: 3px; color: #aaa; }
+
+.benefits {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  background: #141414; padding: 30px 10%; border-block: 1px solid #252525;
+}
+.benefits > div { display: flex; align-items: center; justify-content: center; gap: 15px; border-right: 1px solid #303030; }
+.benefits > div:last-child { border: 0; }
+.benefits svg { color: var(--red); width: 25px; }
+.benefits b, .benefits small { display: block; }
+.benefits b { font-size: 11px; }
+.benefits small { font-size: 10px; color: #888; margin-top: 5px; }
+
+.catalog { padding: 90px 8%; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; margin-bottom: 30px; }
+.section-heading h2 { font-size: clamp(25px, 4vw, 39px); margin: 12px 0 0; letter-spacing: -1.5px; }
+.section-heading > p { color: #888; font-size: 12px; }
+.search-box {
+  display: flex; align-items: center; gap: 12px;
+  background: #151515; border: 1px solid #303030;
+  border-radius: 6px; padding: 0 16px; max-width: 450px;
+}
+.search-box svg { color: #777; }
+.search-box input { width: 100%; background: transparent; border: 0; outline: 0; padding: 15px 0; color: white; font-size: 13px; }
+.filters { display: flex; gap: 10px; flex-wrap: wrap; margin: 24px 0 30px; }
+.filter { padding: 10px 17px; border-radius: 4px; border: 1px solid #333; background: #151515; color: #aaa; font-size: 11px; font-weight: 700; }
+.filter.active, .filter:hover { background: var(--red); border-color: var(--red); color: white; }
+
+.products-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.product-card { background: #151515; border: 1px solid #292929; border-radius: 8px; overflow: hidden; transition: .2s; }
+.product-card:hover { border-color: #a32a2a; transform: translateY(-4px); }
+.product-image {
+  height: 190px; position: relative; display: grid; place-items: center;
+  color: #e63a3a; background: radial-gradient(circle, #351818, #171313 70%);
+}
+.product-category { position: absolute; top: 13px; left: 13px; color: #ff7373; font-size: 9px; text-transform: uppercase; letter-spacing: 1px; }
+.image-caption { position: absolute; bottom: 13px; right: 13px; color: #777; font-size: 8px; letter-spacing: 2px; }
+.product-info { padding: 18px; }
+.product-info h3 { font-size: 14px; margin: 0 0 9px; }
+.product-info p { color: #888; font-size: 11px; min-height: 30px; }
+.product-bottom { border-top: 1px solid #303030; margin-top: 16px; padding-top: 13px; display: flex; justify-content: space-between; align-items: center; }
+.product-bottom span { font-size: 11px; color: #ddd; font-weight: 700; }
+.product-bottom button { background: var(--red); border: 0; border-radius: 5px; width: 34px; height: 34px; color: white; display: grid; place-items: center; }
+.empty { color: #888; text-align: center; padding: 30px; }
+
+.contact {
+  margin: 0 8% 80px; padding: 55px 7%;
+  border: 1px solid #4c2424; border-radius: 10px;
+  background: radial-gradient(ellipse at 80% 50%, #371616, #171111 65%);
+  display: flex; align-items: center; justify-content: space-between; gap: 25px;
+}
+.contact h2 { font-size: 40px; line-height: 1.1; margin: 15px 0; letter-spacing: -2px; }
+.contact p { font-size: 12px; }
+.whatsapp-button { white-space: nowrap; }
+
+footer { padding: 40px 8%; background: #111; border-top: 1px solid #282828; text-align: center; }
+.footer-logo { justify-content: center; margin-bottom: 20px; }
+footer p { color: #777; font-size: 10px; line-height: 1.8; }
+
+.overlay { position: fixed; inset: 0; background: #000b; z-index: 30; display: flex; justify-content: flex-end; }
+.cart-panel { width: min(430px, 100%); background: #151515; height: 100%; padding: 25px; overflow-y: auto; }
+.cart-heading { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #333; padding-bottom: 15px; }
+.cart-heading h2 { font-size: 20px; }
+.cart-heading button { border: 0; background: none; color: white; }
+.cart-item { padding: 17px 0; display: flex; justify-content: space-between; gap: 10px; align-items: center; border-bottom: 1px solid #333; }
+.cart-item b, .cart-item small { display: block; font-size: 12px; }
+.cart-item small { color: #888; margin-top: 6px; }
+.quantity { display: flex; align-items: center; gap: 9px; font-size: 12px; }
+.quantity button { background: #292929; border: 0; color: white; padding: 6px; border-radius: 4px; }
+.checkout { width: 100%; display: flex; justify-content: center; align-items: center; gap: 10px; background: #16a34a; border: 0; border-radius: 5px; color: white; padding: 15px; margin-top: 25px; font-size: 11px; font-weight: 800; }
+
+@media (max-width: 900px) {
+  .products-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero { padding: 65px 7%; }
+  .hero-art { width: 280px; transform: scale(.85); }
+  .catalog { padding: 70px 6%; }
+}
+
+@media (max-width: 600px) {
+  .topbar { justify-content: center; }
+  .topbar span:last-child { display: none; }
+  .header { height: 70px; padding: 0 5%; gap: 10px; }
+  .logo { font-size: 18px; }
+  .logo-icon { width: 36px; height: 36px; }
+  .mobile-toggle { display: block; }
+  .nav { display: none; position: absolute; top: 69px; left: 0; right: 0; padding: 22px; background: #151515; flex-direction: column; gap: 22px; border-bottom: 1px solid #333; }
+  .nav.open { display: flex; }
+  .cart-button { padding: 9px; }
+  .cart-button span { display: none; }
+  .hero { padding: 65px 7% 35px; min-height: auto; }
+  .hero h1 { letter-spacing: -3px; font-size: 53px; }
+  .hero-art { display: none; }
+  .hero-info { gap: 25px; margin-top: 38px; }
+  .hero-info strong { font-size: 19px; }
+  .hero-info small { font-size: 8px; }
+  .benefits { grid-template-columns: 1fr; gap: 20px; padding: 25px; }
+  .benefits > div { justify-content: flex-start; border: 0; }
+  .section-heading { display: block; }
+  .section-heading > p { margin-top: 12px; }
+  .products-grid { gap: 12px; }
+  .product-image { height: 145px; }
+  .product-info { padding: 12px; }
+  .product-info h3 { font-size: 12px; }
+  .product-info p { font-size: 10px; }
+  .product-bottom span { font-size: 9px; }
+  .contact { margin: 0 5% 50px; padding: 30px 22px; flex-direction: column; align-items: flex-start; }
+  .contact h2 { font-size: 34px; }
+  .whatsapp-button { font-size: 9px; }
+}
